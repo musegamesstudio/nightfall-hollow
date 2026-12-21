@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.2.6",
-  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.6/nightfall-hollow-0.2.6.apk",
-  "sha256": "2004be2b0cee06e0bdd2bea13c5f4fded69ac3f646659c60906372ee7d6f04a0",
-  "notes": "Warden attack animation + size fix, and background music (Music switch in Settings)."
+  "versionCode": 14,
+  "versionName": "0.2.7",
+  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.7/nightfall-hollow-0.2.7.apk",
+  "sha256": "b2ce152ae6bbbc395f0c1a76c7b162b9e35f9ac8a0d780d6abef5e87278c12e9",
+  "notes": "Auto Level setting + second-screen fix round (one switch, minimap, dashboard input, faster companion maps)."
 }
