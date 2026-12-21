@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.2.7",
-  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.7/nightfall-hollow-0.2.7.apk",
-  "sha256": "b2ce152ae6bbbc395f0c1a76c7b162b9e35f9ac8a0d780d6abef5e87278c12e9",
-  "notes": "Auto Level setting + second-screen fix round (one switch, minimap, dashboard input, faster companion maps)."
+  "versionCode": 15,
+  "versionName": "0.2.8",
+  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.8/nightfall-hollow-0.2.8.apk",
+  "sha256": "e54b2c7bf1a502d6f5ae8974acd4054be032c570c58e857ce6449c8ab0e7023b",
+  "notes": "Fold portrait flip fix — rotating to portrait now settles instead of flipping back to landscape."
 }
