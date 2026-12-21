@@ -1,1 +1,7 @@
-{"versionCode":12,"versionName":"0.2.5","apkUrl":"https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.5/nightfall-hollow-0.2.5.apk","sha256":"f665201672ae258c1502fd632c6337e8a3275b7d8eacbd98663c7709e6e5053c","notes":"Walk cycles, working second-screen switch, touch-only companion, minimap hides with companion up."}
+{
+  "versionCode": 13,
+  "versionName": "0.2.6",
+  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.6/nightfall-hollow-0.2.6.apk",
+  "sha256": "2004be2b0cee06e0bdd2bea13c5f4fded69ac3f646659c60906372ee7d6f04a0",
+  "notes": "Warden attack animation + size fix, and background music (Music switch in Settings)."
+}
