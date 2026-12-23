@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.2.8",
-  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.2.8/nightfall-hollow-0.2.8.apk",
-  "sha256": "e54b2c7bf1a502d6f5ae8974acd4054be032c570c58e857ce6449c8ab0e7023b",
-  "notes": "Fold portrait flip fix — rotating to portrait now settles instead of flipping back to landscape."
+  "versionCode": 16,
+  "versionName": "0.3.0",
+  "apkUrl": "https://github.com/musegamesstudio/nightfall-hollow/releases/download/v0.3.0/nightfall-hollow-0.3.0.apk",
+  "sha256": "eb0a0a200d32b6828527cd6bc72deb621a32002a9b5e9932269b654f23d98bd6",
+  "notes": "0.3.0 - menu overhaul: pinned shell, tab rails, attention badges, richer rows; scaling curbs (weapon Lv8 / charm Lv5 caps, item tier caps, smoother XP curve); gem pull accelerates; save-safe migration for over-cap saves."
 }
